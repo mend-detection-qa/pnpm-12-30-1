@@ -1,0 +1,132 @@
+{
+	"lockfileVersion": "13.0",
+	"settings": {
+		"autoInstallPeers": true,
+		"excludeLinksFromLockfile": false,
+	},
+	"projects": {
+		".": {
+			"dependencies": {
+				"chalk": {
+					"specifier": "^4.1.2",
+					"version": "4.1.2",
+				},
+				"is-odd": {
+					"specifier": "^3.0.1",
+					"version": "3.0.1",
+				},
+			},
+			"devDependencies": {
+				"debug": "4.3.7",
+				"node": "tool:24.6.0",
+			},
+		},
+		"packages/range-tool": {
+			"dependencies": {
+				"semver": {
+					"specifier": "^7.6.3",
+					"version": "7.6.3",
+				},
+			},
+			"devDependencies": {
+				"node": {
+					"specifier": "tool:^24.4.0",
+					"version": "tool:24.6.0",
+				},
+			},
+		},
+	},
+	"packages": {
+		"ansi-styles@4.3.0": {
+			"integrity": "sha512-DtoSQm4XN/bn1GSxrVFSJc7NyrBgAMIe0l1OuPmBopU0qkXTaRyEzt/rf5x3qPcuotbzXudN5dbFm0gb3WiZ+w==",
+			"dependencies": {
+				"color-convert": "2.0.1",
+			},
+		},
+		"chalk@4.1.2": {
+			"integrity": "sha512-m/APcsp1Z8nWDOQ1f/5HSUS7SLdL53OxOHqFOjWWeTk8FB8Ngv/nYAMPwl+V8F2eJ1VKw/h0Lkgziy7+Sb2Fog==",
+			"dependencies": {
+				"ansi-styles": "4.3.0",
+				"supports-color": "7.2.0",
+			},
+		},
+		"color-convert@2.0.1": {
+			"integrity": "sha512-UU/c1cIohhFOpjJONYe8yox1Rh3AZXEBswqiPPOq03sLMkS2x+9Kz3cBQv0p/QagAQjvWcQZlEkoVEVrZllZVw==",
+			"dependencies": {
+				"color-name": "1.1.4",
+			},
+		},
+		"color-name@1.1.4": {
+			"integrity": "sha512-puy4BpGVi28XNR1MZEy+Xgl+bWibGbi41QHIlyTqghf05Ks9fQYrL7HCi5M+T40Up0WcJgS1I8g7/A5eJq4mPQ==",
+		},
+		"debug@4.3.7": {
+			"integrity": "sha512-VRRmk4XkZY+Ef1+cJtioLAorcWHGikT5zXkz/QzZBgl/Jq2UHXudjxPhOw0CN4mv5NOHiHsiG7pgbQYFYSM/5A==",
+			"dependencies": {
+				"ms": "2.1.3",
+			},
+		},
+		"has-flag@4.0.0": {
+			"integrity": "sha512-E5m9qPY57hlb8rcqpYZ/uPrae1dS6sR2SMX2d4QM1CBBH64HQ35oNRAZoenvVDgfePSxqwhTZxpCxm8yIYwE5A==",
+		},
+		"is-number@6.0.0": {
+			"integrity": "sha512-XNE/eBx1ijPZvRN5JO1usERm7NvL4BDxAcDLYzQc0ttvwUJwrNClZSUXeUqoDnxxTX1xlogxmaAajMXqJx/jWg==",
+		},
+		"is-odd@3.0.1": {
+			"integrity": "sha512-Ocdagt9aJ1upvZ9idIq3+CG99QRK5NSDIVjaRH6RQjADnhDyWjzLy3OFVeLRN4/yd3SEY4Vzhw8jh38OBT3DIA==",
+			"dependencies": {
+				"is-number": "6.0.0",
+			},
+		},
+		"ms@2.1.3": {
+			"integrity": "sha512-61XDE0U8JOSBq8tvmDzmGhfHxauuweslQyap2smyRlsq+c+iepU8jDwZS/YFjAqfF6gwAEsqt8y1bk5KIaJzmA==",
+		},
+		"node@tool:24.6.0": {
+			"resolution": {
+				"type": "variations",
+				"variants": [
+					{
+						"resolution": {
+							"type": "binary",
+							"archive": "tarball",
+							"bin": "bin/node",
+							"integrity": "sha256-HzsbKX04C2s9+7WNOqtL7N3f3LAK+pHcOcksNhIw1YY=",
+							"url": "https://nodejs.org/download/release/v24.6.0/node-v24.6.0-linux-x64.tar.gz",
+						},
+						"targets": [
+							{
+								"os": "linux",
+								"cpu": "x64",
+							},
+						],
+					},
+					{
+						"resolution": {
+							"type": "binary",
+							"archive": "tarball",
+							"bin": "bin/node",
+							"integrity": "sha256-N8Q5hcPqQe6MRxlwGWfbHSEr28/sTR9TgmEw1nkVa+I=",
+							"url": "https://nodejs.org/download/release/v24.6.0/node-v24.6.0-darwin-arm64.tar.gz",
+						},
+						"targets": [
+							{
+								"os": "darwin",
+								"cpu": "arm64",
+							},
+						],
+					},
+				],
+			},
+			"version": "24.6.0",
+			"hasBin": true,
+		},
+		"semver@7.6.3": {
+			"integrity": "sha512-EymuAmSVDzImqAo1SabdXfJm/2zq5isHm5HHVJdVRZPIi/LmMmJRdCyCn0K0X3ce0n7luc/A7TJUpXT6N3+cgA==",
+		},
+		"supports-color@7.2.0": {
+			"integrity": "sha512-evFLkKMAvXZudy1kwvNRaU9O4hdf10qP2IR/zarMOBx0vdrppQYrvMC1v61gUJBg+Lf8ikXuescF0Bs0uNNBEg==",
+			"dependencies": {
+				"has-flag": "4.0.0",
+			},
+		},
+	},
+}

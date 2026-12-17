@@ -1,0 +1,20 @@
+{
+  "name": "lockfile-v13-tool-specifier-probe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Probe: pnpm v13 lockfile writing devEngines.runtime as tool:",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "is-odd": "^3.0.1"
+  },
+  "devDependencies": {
+    "debug": "4.3.7"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.6.0",
+      "onFail": "download"
+    }
+  }
+}

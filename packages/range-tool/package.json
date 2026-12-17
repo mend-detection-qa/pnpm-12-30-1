@@ -1,0 +1,15 @@
+{
+  "name": "@probe/range-tool",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "semver": "^7.6.3"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.4.0",
+      "onFail": "download"
+    }
+  }
+}

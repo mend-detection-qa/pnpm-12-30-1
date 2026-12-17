@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-12-17T09:06:38.576095+00:00",
+  "packages": {
+    "@probe/range-tool": {
+      "dependencies": [
+        "node",
+        "semver"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "local",
+      "source_detail": {
+        "lockfile_project": "packages/range-tool",
+        "path": "packages/range-tool",
+        "type": "path",
+        "workspace": true
+      },
+      "version": "1.0.0"
+    },
+    "ansi-styles": {
+      "dependencies": [
+        "color-convert"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-DtoSQm4XN/bn1GSxrVFSJc7NyrBgAMIe0l1OuPmBopU0qkXTaRyEzt/rf5x3qPcuotbzXudN5dbFm0gb3WiZ+w=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "4.3.0"
+    },
+    "chalk": {
+      "dependencies": [
+        "ansi-styles",
+        "supports-color"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-m/APcsp1Z8nWDOQ1f/5HSUS7SLdL53OxOHqFOjWWeTk8FB8Ngv/nYAMPwl+V8F2eJ1VKw/h0Lkgziy7+Sb2Fog=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "4.1.2"
+    },
+    "color-convert": {
+      "dependencies": [
+        "color-name"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-UU/c1cIohhFOpjJONYe8yox1Rh3AZXEBswqiPPOq03sLMkS2x+9Kz3cBQv0p/QagAQjvWcQZlEkoVEVrZllZVw=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "2.0.1"
+    },
+    "color-name": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-puy4BpGVi28XNR1MZEy+Xgl+bWibGbi41QHIlyTqghf05Ks9fQYrL7HCi5M+T40Up0WcJgS1I8g7/A5eJq4mPQ=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "1.1.4"
+    },
+    "debug": {
+      "dependencies": [
+        "ms"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [
+        "sha512-VRRmk4XkZY+Ef1+cJtioLAorcWHGikT5zXkz/QzZBgl/Jq2UHXudjxPhOw0CN4mv5NOHiHsiG7pgbQYFYSM/5A=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "4.3.7"
+    },
+    "has-flag": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-E5m9qPY57hlb8rcqpYZ/uPrae1dS6sR2SMX2d4QM1CBBH64HQ35oNRAZoenvVDgfePSxqwhTZxpCxm8yIYwE5A=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "4.0.0"
+    },
+    "is-number": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-XNE/eBx1ijPZvRN5JO1usERm7NvL4BDxAcDLYzQc0ttvwUJwrNClZSUXeUqoDnxxTX1xlogxmaAajMXqJx/jWg=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "6.0.0"
+    },
+    "is-odd": {
+      "dependencies": [
+        "is-number"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-Ocdagt9aJ1upvZ9idIq3+CG99QRK5NSDIVjaRH6RQjADnhDyWjzLy3OFVeLRN4/yd3SEY4Vzhw8jh38OBT3DIA=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "3.0.1"
+    },
+    "ms": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [
+        "sha512-61XDE0U8JOSBq8tvmDzmGhfHxauuweslQyap2smyRlsq+c+iepU8jDwZS/YFjAqfF6gwAEsqt8y1bk5KIaJzmA=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "2.1.3"
+    },
+    "node": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [
+        "sha256-HzsbKX04C2s9+7WNOqtL7N3f3LAK+pHcOcksNhIw1YY=",
+        "sha256-N8Q5hcPqQe6MRxlwGWfbHSEr28/sTR9TgmEw1nkVa+I="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "url",
+      "source_detail": {
+        "has_bin": true,
+        "lockfile_key": "node@tool:24.6.0",
+        "lockfile_version_string": "tool:24.6.0",
+        "protocol": "tool",
+        "resolution_type": "variations",
+        "specifiers": {
+          ".": "tool:24.6.0",
+          "packages/range-tool": "tool:^24.4.0"
+        },
+        "type": "url",
+        "variants": [
+          {
+            "targets": [
+              {
+                "cpu": "x64",
+                "os": "linux"
+              }
+            ],
+            "url": "https://nodejs.org/download/release/v24.6.0/node-v24.6.0-linux-x64.tar.gz"
+          },
+          {
+            "targets": [
+              {
+                "cpu": "arm64",
+                "os": "darwin"
+              }
+            ],
+            "url": "https://nodejs.org/download/release/v24.6.0/node-v24.6.0-darwin-arm64.tar.gz"
+          }
+        ]
+      },
+      "version": "24.6.0"
+    },
+    "semver": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-EymuAmSVDzImqAo1SabdXfJm/2zq5isHm5HHVJdVRZPIi/LmMmJRdCyCn0K0X3ce0n7luc/A7TJUpXT6N3+cgA=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "7.6.3"
+    },
+    "supports-color": {
+      "dependencies": [
+        "has-flag"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [
+        "sha512-evFLkKMAvXZudy1kwvNRaU9O4hdf10qP2IR/zarMOBx0vdrppQYrvMC1v61gUJBg+Lf8ikXuescF0Bs0uNNBEg=="
+      ],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "type": "registry"
+      },
+      "version": "7.2.0"
+    }
+  },
+  "pm": "pnpm",
+  "pm_version_tested": "7",
+  "project_metadata": {
+    "extras": {},
+    "groups": [
+      "main",
+      "dev"
+    ],
+    "optional_groups": []
+  },
+  "root": {
+    "dependencies": [
+      "chalk",
+      "debug",
+      "is-odd",
+      "node"
+    ],
+    "name": "lockfile-v13-tool-specifier-probe",
+    "version": "1.0.0"
+  },
+  "schema_version": "1.0",
+  "source_file": "/opt/qa-detection-agents/output/_call-194d451c7418/pnpm/lockfile-v13-tool-specifier-20261217-090509/pnpm-lock.yaml",
+  "warnings": [
+    "Built by hand from lockfileVersion 13.0 (tab-indented JSON with trailing commas stripped; 'projects' map, no 'snapshots'); plugins/js-pnpm parse_lock.py has no v13 support and was not used. pnpm CLI was not run.",
+    "Lockfile is PROVISIONAL (not produced by a released pnpm); integrity values are synthetic.",
+    "Workspace member @probe/range-tool (project packages/range-tool) is modeled as a source=local package with its own direct deps (semver, node). It is NOT in root.dependencies because the root project does not depend on it; it is intentionally unreachable from root (single schema 1.0 tree, no subtrees[]).",
+    "ASSUMPTION: the tool entry (node@tool:24.6.0) is reported as package key 'node' version '24.6.0' (tool: prefix stripped), group dev, source 'url' (binary tarball variations resolution, not a registry packument), same as a runtime:-spelled v9 lockfile. Neither the UA javascript.md resolver doc nor naming-conventions.md addresses tool:/runtime: entries; lockfile-format.md and the lockfile-v13-tool-specifier catalog entry only state Mend must detect the tool dependency and treat tool: == runtime:. Whether Mend actually reports or excludes it is unverified.",
+    "Both projects' node specifiers (exact 'tool:24.6.0' in '.', range 'tool:^24.4.0' in packages/range-tool) resolve to the single package node@tool:24.6.0; the ranged specifier is recorded in packages.node.source_detail.specifiers.",
+    "Direct dev deps (debug, node) are included in root.dependencies with group 'dev'; debug's transitive ms is group 'dev'."
+  ]
+}
